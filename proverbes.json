@@ -1,0 +1,1633 @@
+ 
+[
+  {
+    "theme": "arahaba",
+    "texte": "Ny tonga tsy miarahaba hono, naman'ny tezitra"
+  },
+  {
+    "theme": "arahaba",
+    "texte": "Ny arahabain-tsy mamaly, naman'ny sosotra"
+  },
+  {
+    "theme": "arahaba",
+    "texte": "Ny arahaba sy ny firarian-tsoa dia toy ny masoandro miposaka avy any atsinanana, ka ny avo no tratrany mialoha, ary ny fiantefany dia toy ny masoandro eny andrefana ka mahenika ny isam-baravarana mivoha"
+  },
+  {
+    "theme": "arahaba",
+    "texte": "Aza manao arahaba mamba, tsy mba fitia fa tahotra"
+  },
+  {
+    "theme": "arahaba",
+    "texte": "Ny vatolahy an-tampon-kavoana no arahabaina tsy mba mamaly, atao mbay lalana tsy mba mivolana"
+  },
+  {
+    "theme": "arahaba",
+    "texte": "Arahabarabao ny mpandalo fa tsy fantatra izay ho rafozana"
+  },
+  {
+    "theme": "arahaba",
+    "texte": "Arahaba ririnina, samy vita"
+  },
+  {
+    "theme": "adidy",
+    "texte": "Ny adidy tsy an'olon-dratsy"
+  },
+  {
+    "theme": "adidy",
+    "texte": "Nanasa vahiny tsy tonga, sady voky no afaka adidy"
+  },
+  {
+    "theme": "adidy",
+    "texte": "Afaka adidy amin'ny fatana, fa nandroso kitay tsy nirehitra"
+  },
+  {
+    "theme": "adidy",
+    "texte": "Fandrotrarana an-tanána haolo, ka misolo anaran-dray tsy satry"
+  },
+  {
+    "theme": "adidy",
+    "texte": "Teny soa sakafo, vava ratsy adidy"
+  },
+  {
+    "theme": "adala",
+    "texte": "Ny adala no tsy ambakaina, Andriamanitra no atahorana"
+  },
+  {
+    "theme": "adala",
+    "texte": "Ny adala no toa an-drainy"
+  },
+  {
+    "theme": "adala",
+    "texte": "Ady amin'adala ka ny hendry no miala"
+  },
+  {
+    "theme": "adala",
+    "texte": "Soron'afon'adala, ka ny eo aloha tsy levona, ny ao aoriana asesika ihany"
+  },
+  {
+    "theme": "adala",
+    "texte": "Vorona azon'adala, ka raha tsy maty aza mifohafoha volo"
+  },
+  {
+    "theme": "adala",
+    "texte": "Adala very renin'anka, ka mitahiry an-karon-doha-body"
+  },
+  {
+    "theme": "adala",
+    "texte": "Ady amin'adala, ny manam-panahy no mandefitra"
+  },
+  {
+    "theme": "adala",
+    "texte": "Adala nomen-tanan'ondry, ka na soloina hofany aza tsy mety"
+  },
+  {
+    "theme": "ady",
+    "texte": "Ady amin'adala ka ny hendry no miala"
+  },
+  {
+    "theme": "ady",
+    "texte": "Ady amin'adala, ny manam-panahy no mandefitra"
+  },
+  {
+    "theme": "ady",
+    "texte": "Hady vomangan'i Kirijavola, ka avy diso ny voamasony no potsirina"
+  },
+  {
+    "theme": "ady",
+    "texte": "Izay tay miady olom-bodo, fa izay to-fo mpamosavy"
+  },
+  {
+    "theme": "ady",
+    "texte": "Mifankatia tsy mifamarafara, ady no iafarany"
+  },
+  {
+    "theme": "ady",
+    "texte": "Tolona am-batolampy ny fisinana, ka izay tsy mitandrina no vaky loha"
+  },
+  {
+    "theme": "ady",
+    "texte": "Adin'ombalahin'ny mpianakavy: ny mahery tsy hobiana, ny resy tsy akoraina"
+  },
+  {
+    "theme": "ady",
+    "texte": "Ady varotry ny mananon-tena ka, raikitra vao tora kovitra"
+  },
+  {
+    "theme": "ady",
+    "texte": "Ady lova, ady fananana, fa tsimbino ny fihavanana"
+  },
+  {
+    "theme": "ady",
+    "texte": "Aza manao toy ny laona sy fanoto, izy mivady no miady ka ny ankizy no voatorotoro"
+  },
+  {
+    "theme": "ady",
+    "texte": "Beloha mandeha an'ady, ka mitono-tena amin'ny tsy antony"
+  },
+  {
+    "theme": "ady",
+    "texte": "Ombalahy resy an'ady ka mifika ny antsoro maina"
+  },
+  {
+    "theme": "ady",
+    "texte": "Raha miady izaho sy ny zanany, tsy aleon'ny azy naterany"
+  },
+  {
+    "theme": "ady",
+    "texte": "Ady aman-kavana, izay mahavita be no manenina"
+  },
+{
+    "theme": "afo",
+    "texte": "Donak'afon'Analakely, avy hatrany dia eny ambovonana"
+  },
+  {
+    "theme": "afo",
+    "texte": "Misoko mangina toy ny otrik'afon'apombo"
+  },
+  {
+    "theme": "afo",
+    "texte": "Soron'afon'adala, ka ny eo aloha tsy levona, ny ao aoriana asesika ihany"
+  },
+  {
+    "theme": "afo",
+    "texte": "Afo ny fitiavana ka tsy azo sangizia"
+  },
+  {
+    "theme": "afo",
+    "texte": "Afo lavitra tsy azo amindroana"
+  },
+  {
+    "theme": "afo",
+    "texte": "Ny marina toy ny afo ka raha kobonina mandoro"
+  },
+  {
+    "theme": "afo",
+    "texte": "Afo mandoro, sady sakaiza no fahavalo"
+  },
+  {
+    "theme": "ahiahy",
+    "texte": "Ny ahiahy hono tsy hihavanana"
+  },
+  {
+    "theme": "ahitra",
+    "texte": "Valala tsy ampoky ny ahitra, ka mifiaka ny antsoro-maina"
+  },
+  {
+    "theme": "aina",
+    "texte": "Ny aina fitahy, ny herim-po fanary"
+  },
+  {
+    "theme": "aina",
+    "texte": "Kibobo voafandrika, ka ny mandrimandry no ahazoana aina"
+  },
+  {
+    "theme": "aina",
+    "texte": "Aina ity hoy rainimanonja"
+  },
+  {
+    "theme": "akanga",
+    "texte": "Mahita ny akanga tsara soratra, ka manary ny akoho taman-trano"
+  },
+  {
+    "theme": "akanga",
+    "texte": "Akanga tapa-kelatra amoron'ala, ka handroso tsy afaka, hiverina manin-kavana vakin'amboa"
+  },
+  {
+    "theme": "akanga",
+    "texte": "Ny mita-be tsy lanin'ny mamba, ary ny akanga maro tsy"
+  },
+  {
+    "theme": "akanga",
+    "texte": "Akanga mitsindroka am-batolampy, ka voky vao fanimpanina"
+  },
+  {
+    "theme": "ala",
+    "texte": "Aza matoky rahalay mahay mandrafitra, ka hitondra hazo bila avy any anala"
+  },
+  {
+    "theme": "ala",
+    "texte": "Mpirahalahy mian'ala, ka izy tokiko, izaho tokiny avy any an'ala"
+  },
+  {
+    "theme": "alahelo",
+    "texte": "Ny alahelo tsy ambara havana hono, zakan'ny tompony ihany"
+  },
+  {
+    "theme": "alahelo",
+    "texte": "Aza malahelo maty voalavo an-kibo, fa ny any an-tsaha mbola hiakatra"
+  },
+{
+    "theme": "amboa",
+    "texte": "Fihavanan'amboa ka ravan'ny taolana iray"
+  },
+  {
+    "theme": "amboa",
+    "texte": "Ny akanga maro tay vakin'amboa"
+  },
+  {
+    "theme": "amboa",
+    "texte": "Valalan'amboa, ka ny tompony aza tsy tia"
+  },
+  {
+    "theme": "amboa",
+    "texte": "Aza mba kaikerin'ny amboa kely tiana"
+  },
+  {
+    "theme": "anatra",
+    "texte": "Mpiasabe voton'anatra, ka eny an-tsena avy no manao mbay lalana"
+  },
+  {
+    "theme": "anatra",
+    "texte": "Ny nenina tsy co aloha hananatra fa ao aoriana handatsa mahafanina"
+  },
+  {
+    "theme": "anatra",
+    "texte": "Ny ana-dray aman-dreny hono toy ny tsipak'ombalahy, ka raha mahavoa mahafaty fa raha tsy mahavoa kosa"
+  },
+  {
+    "theme": "anatra",
+    "texte": "Ny anatra hono toy ny voankazo an'ala, ny mamy atelina, fa ny mangidy kosa aloa"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Manao an'Andriamanitra tsy misy, ka mitsambiki-mikipy"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Aza ny lohasaha mangina no jerena fa Andriamanitra ao an-tampon'ny loha"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Ny adala no tsy ambakaina, Andriamanitra no atahorana"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Andriamanitra no nanome, fa i Balita no tsy nambinina"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Andriamanitra tsy andrin'ny hafa, andriko ihany"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Fikasana ny an'olombelona, fa ny didy an'Andriamanitra"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Rafotsibe mita rano, ka izay mahasoa ataon'Andriamanitra"
+  },
+  {
+    "theme": "andriamanitra",
+    "texte": "Avo fijery Andriamanitra, ka mahita ny takona"
+  },
+  {
+    "theme": "andriana",
+    "texte": "Aleo halan'andriana, toy izay halam-bahouka"
+  },
+  {
+    "theme": "andriana",
+    "texte": "Ny tanin'andriana tian-konenana, ka ny satan'andriana tsy arahina"
+  },
+  {
+    "theme": "andriana",
+    "texte": "Izay miova sata, miova andriana"
+  },
+  {
+    "theme": "andriana",
+    "texte": "Ny maniruka andriana hono, mahabotrabotramaty voky"
+  },
+  {
+    "theme": "andriana",
+    "texte": "Andevo tokana amin'andriana, raha tsy maty iraka"
+  },
+  {
+    "theme": "andro",
+    "texte": "Ny arivolahy, tsy maty indray andro"
+  },
+  {
+    "theme": "andro",
+    "texte": "Andro iray toa zato"
+  },
+  {
+    "theme": "anjara",
+    "texte": "Ny anjara tay midify"
+  },
+  {
+    "theme": "anjara",
+    "texte": "Anjara voatendrin'ny vintana, koa dia raisina an-kafaliana"
+  },
+  {
+    "theme": "ankizy",
+    "texte": "Ankizy nilaozan-tsakaiza, ka milalao vovok'irery"
+  },
+  {
+    "theme": "antananarivo",
+    "texte": "Tranoben'Antananarivo, ka izay mahavita aloha no manenina"
+  },
+  {
+    "theme": "antananarivo",
+    "texte": "Mirehaka amin'ny be tsy ananana tahaka ny vadikelin'Antananarivo"
+  },
+  {
+    "theme": "antananarivo",
+    "texte": "Antananarivo no tsara trano, ka Ivakiniadiana no sola vatony"
+  },
+  {
+    "theme": "antitra",
+    "texte": "Antitra mampiady kalo, ka ny antitra antitra ihany"
+  },
+  {
+    "theme": "antitra",
+    "texte": "Tanora ratsy fihary, ka antitra vao ratsy laoka"
+  },
+  {
+    "theme": "antitra",
+    "texte": "Ny tanora vato mandondona, ny antitra hazo amoron-tevana"
+  },
+  {
+    "theme": "antitra",
+    "texte": "Antitra aho vao be ny tanora"
+  },
+  {
+    "theme": "antitra",
+    "texte": "Manaram-po fahazaza, ka maka kitay fotsy volo"
+  },
+  {
+    "theme": "antitra",
+    "texte": "Antitra kendarn-bodiakoho, ka omem-boninahitra indray vao mivadi-boamaso"
+  },
+  {
+    "theme": "antitra",
+    "texte": "Tanora tay namboly fary, antitra vao tia siramamy"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Akohokely mifatotra mahazaka, mizaka ny tsy eran'ny aina"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Manao azy tsy ho tratry ny aloka, ka tratry ny alok'akoho"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Ny olona no manitsa-bazimba, ka ny akoho no ahanton-doha"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Mahery an-tanana toy ny akoholahy fataka"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Lasan-ko bikany toy ny akoholahy fahavaratra"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Lainga marivo-tototra, ka ahelezin'ny akoho tokan'anaka"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Sotro ranon'akoho ka izay kely azo no andrandraina"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Mitsapatsapa vodin'akoho: raha tsy tay, dia atody"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Ataovy toy ny lamban'akoho ny fitiavana, ka faty no isarahana"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Faly sahirana toy ny akohokely tsipazam-potsimbary"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Akoho nopahom-papango, ka lasa ambony vao tra-pahoriana"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Akoho nikotri-borona, ka nisasatra amin'ny tsy ho an'ny tena"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Mitoto vary diavolana, ka maka fanahy ny akoho"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Nahita ny akanga tsara soratra, ka manary ny akoho taman-trano"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Raha sery vitan'anamalaho, aza amonoana vatotr'akoho Ny akoho no tsy nanidina hono, tsy nahandry ny andro zoma"
+  },
+  {
+    "theme": "akoho",
+    "texte": "Tsy misy mabay mamindra tahaka ny akoho, fa rehefa mandia suhafa solafaka ihany"
+  },
+  {
+    "theme": "alika",
+    "texte": "Ny alika no miverina amin'ny naloany"
+  },
+  {
+    "theme": "alika",
+    "texte": "Aza mandaka ambos mandry"
+  },
+  {
+    "theme": "alika",
+    "texte": "Vovon'alika, tsy hery fa tahotra"
+  },
+  {
+    "theme": "alika",
+    "texte": "Sotro ranon'alika, farany vao misy ventiny"
+  },
+  {
+    "theme": "alika",
+    "texte": "Tsy alikalahin'ialahy ny ben'ny Tanana, ka sady hamafa lalana no hitsoka kiririoka"
+  },
+  {
+    "theme": "alika",
+    "texte": "Toy ny valalan'alika, ka ny tompony aza tsy tia"
+  },
+  {
+    "theme": "alika",
+    "texte": "Varotr'alika, ka tsy hifanerena"
+  },
+  {
+    "theme": "alika",
+    "texte": "Ny alika enjehina, fa ny kisoa lafo vidy"
+  },
+  {
+    "theme": "alika",
+    "texte": "Mivadika tahaka ny lohalik'alika, ny aloha indray no lasa aoriana"
+  },
+  {
+    "theme": "alika",
+    "texte": "Ampangain'ny tainy tahaka ny alika nihinan-droatra"
+  },
+  {
+    "theme": "alika",
+    "texte": "Alika mivahiny an-tany tsy fantatre, tonga tsy misy mpitsena, lasa tsy misy mpanatitra, atoandro tsy misy mpangoraka, harivariva misy mitoraka"
+  },
+  {
+    "theme": "alika",
+    "texte": "Tsy ambony tsy ambany ohatran'ny lohalik'alika"
+  },
+  {
+    "theme": "alika",
+    "texte": "Ny alika no jamban'ny taolana, fa ny olona no jamban'ny vola"
+  },
+  {
+    "theme": "amalona",
+    "texte": "Ny olombelona dia toy ny amalona an-drano, ka be siasia"
+  },
+  {
+    "theme": "amalona",
+    "texte": "Na fy aza ny amalona, ny lela tsy atao jono"
+  },
+  {
+    "theme": "amalona",
+    "texte": "Naniraka amalona hatsaka, afoizo fa tonga an-tanindrazany"
+  },
+  {
+    "theme": "angady",
+    "texte": "Angady ondry sy reniakoho, izay mamanda no resy"
+  },
+  {
+    "theme": "angady",
+    "texte": "Mindrana angady lohataona, ka maniraka ny tompony hiasa"
+  },
+  {
+    "theme": "atody",
+    "texte": "Ny teny toy ny atody, ka raha foy manan elatra"
+  },
+  {
+    "theme": "atody",
+    "texte": "Atody fito fototra, tay hilaozan'izay ho lamokany"
+  },
+  {
+    "theme": "atody",
+    "texte": "Ny atody tsy miady amam-bato"
+  },
+  {
+    "theme": "asa",
+    "texte": "Vavolombelon'ny mpiasa ny bainga"
+  },
+  {
+    "theme": "asa",
+    "texte": "Asa vadi-drano, tsy vita raha tsy ifanakonana"
+  },
+  {
+    "theme": "asa",
+    "texte": "Aza mitarain-tana miepaka"
+  },
+  {
+    "theme": "asa",
+    "texte": "Asa, atao an-kira, toa vita tsy natao"
+  },
+  {
+    "theme": "asa",
+    "texte": "Ny asa vita no ifampitsarana"
+  },
+  {
+    "theme": "banga",
+    "texte": "Aza manararaotra tahaka ny banga mihomehy alina"
+  },
+  {
+    "theme": "banga",
+    "texte": "Banga nihinam-boatavo, ka tsako tokana ihany"
+  },
+  {
+    "theme": "biby",
+    "texte": "Vitsika nahazo valala, tonga ny entana, fa ny vava no tsy omby"
+  },
+  {
+    "theme": "biby",
+    "texte": "Aleo enjehin'ny omby masiaka, toy izay enjehin'ny eritreritew"
+  },
+  {
+    "theme": "biby",
+    "texte": "Raha mety ny atao, ny sahobakaka aza mampidi-drano-ketsa"
+  },
+  {
+    "theme": "biby",
+    "texte": "Namono biby tsy nahafaty, ka ifoteran'ny rambony"
+  },
+  {
+    "theme": "biby",
+    "texte": "Miriorio foana toy ny angidina, ka any an-kady no iafarany"
+  },
+  {
+    "theme": "biby",
+    "texte": "Na fy aza ny amalona, ny lela tsy atao jono"
+  },
+  {
+    "theme": "biby",
+    "texte": "Tsy ambony tsy ambany ohatran'ny lohalik'alika"
+  },
+  {
+    "theme": "biby",
+    "texte": "Atoandro fitery ronono, ka ilaozan'ny omby mihahaka"
+  },
+  {
+    "theme": "biby",
+    "texte": "Gisalahy homan-ketsa, ka izy mangalatra indray no avo vava"
+  },
+  {
+    "theme": "biby",
+    "texte": "Ganagana mitety asa, ka ny tratra mangana, ny hanina tsy azo"
+  },
+  {
+    "theme": "boka",
+    "texte": "Boka nihinan-kitoza, ny fihinanana lavorary, fa ny manala kaka no ady mafana"
+  },
+  {
+    "theme": "boka",
+    "texte": "Boka nangala-pary, ny fary tsy azo, ny tanana feno lay"
+  },
+  {
+    "theme": "boka",
+    "texte": "Boka nangala-boatavo, mifampítolona samy malama"
+  },
+  {
+    "theme": "boka",
+    "texte": "Vitam-boka, ka tsy azo janteherana"
+  },
+  {
+    "theme": "boka",
+    "texte": "Boka mangata-pitahiana, Zanahary hanome indray no amokonana totohondry"
+  },
+  {
+    "theme": "diavolana",
+    "texte": "Diavolan-ko-lava, kilalao mbola ho ela"
+  },
+  {
+    "theme": "diavolana",
+    "texte": "Mitoto vary diavolana, ka maka fanahy ny akoho"
+  },
+  {
+    "theme": "dobo",
+    "texte": "Ny dobo tsy hita no mahamanina, fa rebefa hita sahala ihany"
+  },
+  {
+    "theme": "elatra",
+    "texte": "Ny tony toy ny atody, ka raha foy manan'elatra"
+  },
+  {
+    "theme": "elatra",
+    "texte": "Valala ela nanidinana, folak'elatra: raha mahafoy ahy mba foiko"
+  },
+  {
+    "theme": "endrika",
+    "texte": "Ny tarehy no ratsy, ka ny volo no solankolara"
+  },
+  {
+    "theme": "endrika",
+    "texte": "Toy ny sahondra ambony vato, ka endrik'izay toerany"
+  },
+  {
+    "theme": "endrika",
+    "texte": "Ratsy tarehy mangata-bady, ka misalovana ny anaran-drainy"
+  },
+  {
+    "theme": "endrika",
+    "texte": "Ratsy tarehy andeha hilanonana, ka ny maraina thany no izy"
+  },
+  {
+    "theme": "eritreritra",
+    "texte": "Aleo enjehin'ny omby masiaka, toy izay enjehin'ny eritreritra"
+  },
+  {
+    "theme": "fady",
+    "texte": "Tay ny tany no fady fa ny vavam-bahoaka"
+  },
+  {
+    "theme": "fady",
+    "texte": "Fady toy ny tanora mamboly voara, fa mahafolaka an-datony"
+  },
+  {
+    "theme": "fahadisoam-panantenana",
+    "texte": "Ny nantenain-kanirina indray no nampivandravandra"
+  },
+  {
+    "theme": "fahafatesana",
+    "texte": "Raha maty aho, matesa rahavana"
+  },
+  {
+    "theme": "fahafatesana",
+    "texte": "Aza manao ranomaso tsy miaraka amam-paty"
+  },
+  {
+    "theme": "fahafatesana",
+    "texte": "Zara hetra ny fahafatesana, ka samy mandray ny anjarany"
+  },
+  {
+    "theme": "fahafatesana",
+    "texte": "Mifankatiava ny velona, fa ny maty efa tay namana"
+  },
+  {
+    "theme": "fahakamoana",
+    "texte": "Mandehana dieny malaina, fa rehefa mazoto tsy afaka intsony"
+  },
+  {
+    "theme": "fahakamoana",
+    "texte": "Ny kamo ihany no sasatra"
+  },
+  {
+    "theme": "fahakamoana",
+    "texte": "Taitra ny olona tsy mba taitra, ka taitra irery vao mamaky takotra"
+  },
+  {
+    "theme": "fahihirana",
+    "texte": "Horik'Ambohimanambola, aleo lo toy izay ho an-kavana"
+  },
+  {
+    "theme": "fahihirana",
+    "texte": "Mpanan-karena mahihitra, maty vao misy milanja"
+  },
+  {
+    "theme": "fahamalinana",
+    "texte": "Ny mahery tsy maody, tsy ela velona"
+  },
+  {
+    "theme": "fahamalinana",
+    "texte": "Ataovy toy ny dian-tanalahy, tsinjovina ny eo aloha, jerena ny aoriana"
+  },
+  {
+    "theme": "fahamalinana",
+    "texte": "Aza manao soro-baton'ilay jamba, efa voa vao mihilana"
+  },
+  {
+    "theme": "fahamalinana",
+    "texte": "Na fy aza ny amalona, ny lela tsy atao jono"
+  },
+  {
+    "theme": "fahasahiana",
+    "texte": "Izay sahy maty, mifono lambamena"
+  },
+{"theme": "fahavaratra",
+    "texte": "Lanonam-pahavaratra, ka ny maraina ihany no heriny"
+  },
+{
+    "theme": "fandeferana",
+    "texte": "Vero taingenam-pody, tsy folaka fa mandefitra"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Ny fihavanana dia tahaka ny volon-kotona: hatonina manalavitra, halavirina manatona"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Aza manao fihavanan-karena, ka tomany handratra ny sasany"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Ataovy fihavanana-bava sy tanana: raha marary ny tanana, mitsoka ny vava, raha marary ny vava misafo ny tanana"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Tanan-kavin sy havanana, izay didy maharary, trano atsimo sy avaratra, izay tsy mahalen-kinlofana"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Ny fihavanana toy ny fasam-bazimba, izay mandrava aloha no kely ila"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Ny ratsy fo tsy mba manan-kavana"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Aza atao fihavanam-bato, ka raha tapaka tsy azo atohy, fa ataovy fihavanan-dandy, ka ny madilana tetenina, ny mainto atohy"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Toy ny rano sy vary, ka an-tsaha tay misaraka, am-bilany tay mifanary"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Aza manao fihavana-molotra, tezitra vao mifanatona"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Aza manao havana raha misy patsa, fa raha lany ny patsa, havan-tetezina"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Ny varotra tay raikitra, tsy maharatsy fihavanana"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Aleo very tsikalakalam-bola, toy izay very tsikalakalam-pihavanana"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Aza atao fihavanan'alika, ka ravan'ny taolana iray"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Valala iray ifanapahana"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Izay mahavangivangy tian-kavana"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Aza atao fihavanan'alika, ka isaky ny mifankahita dia mifanasa vangy"
+  },
+  {
+    "theme": "fihavanana",
+    "texte": "Tsy misy manana ny ampy, fa sambatra izay mifanampy"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Mifankatia tsy mifamarafara, ady no farany"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Fitia lamban'akoho, ka aina no fetra"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Aza stao fitia varavarana, tiana ihany fa atositosika"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Saro-tiavina tea landy mohaka"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Am-bava tsy tia, nefa ao am-po mitaralila"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Fitia tokonana, tiana ihany fa hitsakitsahina"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny fitiavana tahaka ny afo, raha lalaovina mandoro, raha koloina mahamasa-bary"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Aza manao fitia rano trambo, be fihavy fa mora ritra"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny fitia toy ny ketsa, ka raha afindra dia maniry"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Tano ny azo fa sarotra ny mila"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Izay tiana hono mitombo tarehy"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny fitiavana toy ny sora-jandiana, ka samy mifidy izay tiana"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny fitiavana tsy lany hamamiana toy ny fary lava vangy"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Raha zanaka tsy tia ray aman-dreny, miteraha mba ahita"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Raha todim-pitia manodiava, fa ny todim-paty no aza manody"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Raha tiana aza ny zaza, rehefa manaiki-nono akifika ihany"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Raha olona iray no tsy tia, mitotoa koba hatavy"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ataovy toy ny fitia garanadrelina, miketrona vao tena mamy"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny fitia tsy mba hetra, ka terena vao havoaka"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ataovy fitia foza kely, ka lany mbamin'ny akorany"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ataovy fitia vita voady, ka sahy misotro ny aleoko maty"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ataovy fitiavan-dandy, ka ao anatiny manatevina"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Miarahaba mamba, tsy fitia fa tahotra"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Aza asesiky ny fitia tsy tanteraka, ka tsy mahalala ny ranonorana ho avy"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ataovy fitia vostavo: raha lena atao laoka, raha maina atao siny, ary raha vaky atao toham-baliha hikalokaloana isan'andro"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Mifankatiava ny velona, fa ny maty efa tsy namana"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny tiana ihany no hanarina, ary ny adalan'ny tena tafian-damba, fa ny adalan'ny olona hihomehezana"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny fitiavana toy ny sora-jandiana, ka samy mifidy izay tiany"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ataovy fitia-dranon'erika, madini-pihavy fa mahatondra-drano"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Aza manao fitia savony, tiana ihany fa avalana rano"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Tsy mahavaly fitia toa zaza"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Ny tia tsy nitaky sandany, izay no tena tia"
+  },
+  {
+    "theme": "fitiavana",
+    "texte": "Fitiavan-karena, ka ny voninahitra ihany no milanja azy"
+  },
+    { "theme": "fianarana", "texte": "Ny soa fianatra" },
+  { "theme": "fianarana", "texte": "Ny fianarana no lova tsara indrindra" },
+
+  { "theme": "firaisan-kina", "texte": "Ny firaisan-kina no hery" },
+  { "theme": "firaisan-kina", "texte": "Izay mitambatra vato, izay misaraka fasika" },
+  { "theme": "firaisan-kina", "texte": "Tokana tsy mahazo hao" },
+  { "theme": "firaisan-kina", "texte": "Izay be no hery" },
+  { "theme": "firaisan-kina", "texte": "Mitabe tsy lanin'ny mamba" },
+
+  { "theme": "ganagana", "texte": "Ganagana mitety asa, ny tratra mangana, ny hanina tsy azo" },
+  { "theme": "ganagana", "texte": "Herim-po very maina toy ny rano atondraka an-damosin-gana" },
+
+  { "theme": "gisa", "texte": "Misoko miadana tahaka ny ron-gisa" },
+  { "theme": "gisa", "texte": "Gisalahy homan-ketsa, ka izy mangalatra indray no avo vava" },
+
+  { "theme": "hady", "texte": "Hady lalina, ka raha jere-mahafanina, ianjera-mahafaty" },
+  { "theme": "hady", "texte": "Hady vomangan'lkirijavola, tonga dia ny voamasony rio potsirina" },
+
+  { "theme": "hakamoana", "texte": "Ny kamo ihany no sasatra" },
+  { "theme": "hakamoana", "texte": "Atoandro fitery ronono, ka ilaozan'ny omby mihahaka" },
+  { "theme": "hakamoana", "texte": "Mandehana dieny malaina, fa rehefa mazoto tsy afaka intsony" },
+  { "theme": "hakamoana", "texte": "Aza manao kamo be tenda" },
+  { "theme": "hakamoana", "texte": "Aza mitady malemy hanorenam-pangady" },
+  { "theme": "hakamoana", "texte": "Aza manao uriary zato arm-pandriana" },
+
+  { "theme": "halatra", "texte": "Gisalahy homan-ketsa, ka izy mangalatra indray no avo vava" },
+  { "theme": "halatra", "texte": "Olona indray no nangalatra akoho, ka Alasora inay vohitra no voaendrikendrika" },
+
+  { "theme": "hambo", "texte": "Malaza ho zanak'andriana, nefa mbola tsy niaka-drova" },
+  { "theme": "hambo", "texte": "Matin'ny ebo kely, ka ataon'ny alahelo mitakiky" },
+
+  { "theme": "hanina", "texte": "Ny co am-bilia tsy lany, ka ny any am-bilany no takarina" },
+  { "theme": "hanina", "texte": "Aza manao toy ny vilany, ka ny fitombenana efa main'ny afo, ny hanina lasan'ny sasany" },
+
+  { "theme": "hao", "texte": "Tondro tokana tsy mahazo hao" },
+  { "theme": "hao", "texte": "Aza manao toy ny hao ka lolohavina indray vao manaikitra" },
+
+  { "theme": "havana", "texte": "Izay mahavangivangy tian-kavana" },
+  { "theme": "havana", "texte": "Basy atifi-kavana, ka tay afenina fa arangaranga" },
+  { "theme": "havana", "texte": "Ny soa tsy ambara havana hono, atambo miditra ny trano" },
+
+  { "theme": "hazo", "texte": "Ramalina aza mifehy hazo tokana" },
+  { "theme": "hazo", "texte": "Ny hazo mahitsy, tsy hita tsy an'ala" },
+  { "theme": "hazo", "texte": "Hazo tokana an-kadilalana, ka tsenain-drivotra irery" },
+  { "theme": "hazo", "texte": "Toy ny hazo kely atsinanan'Angavo, ka indray mietry, indray misavoana" },
+  { "theme": "hazo", "texte": "Ny hazo no vanon-ko lakana, ny tany naniriany no tsara" },
+
+  { "theme": "hena", "texte": "Aza misolo vaika ny ankalana, ka mitetika hena eo ambony fe Ny hena-maso mahafaty, fa ny hena masaka no mahavelona" },
+  { "theme": "hena", "texte": "Nofon-kena an-tanan-tsaka, lasa tsy hiverina intsony" },
+  { "theme": "hena", "texte": "Trafo-kena ome-mahery: am-hava homana, am-po mieritreritra" },
+  { "theme": "hena", "texte": "Andevolahy namosavy Tompo, nahazo hena indray nanokona, fa tapa-taona niongo-bolo ihany" },
+
+  { "theme": "henatra", "texte": "Toy ny vay an-kaniira, ka sady maharary no mahamenatra" },
+  { "theme": "henatra", "texte": "Ny hena-maso mahafaty, fa ny hena masaka no mahavelona" },
+  { "theme": "henatra", "texte": "Tongo-bakivaky, sady maharary no mahamenatra" },
+
+  { "theme": "hendry", "texte": "Ny hendry mody voky, fa ny adala manesika ihany" },
+
+  { "theme": "hery", "texte": "Ny hery tsy mahaleo ny fanahy" },
+  { "theme": "hery", "texte": "Ny firaisan-kina no hery" },
+  { "theme": "hery", "texte": "Ny mahery tsy maody, tsy ela velona" },
+  { "theme": "hery", "texte": "Ny sandry be tsy hery, ary ny fahatanjahana tsy ody faty" },
+  { "theme": "hery", "texte": "Ny vola fitady, ny herim-po fanary" },
+
+  { "theme": "hevitra", "texte": "Ny hevitry ny maro mahataka-davitra" },
+  { "theme": "hevitra", "texte": "Ny hevitra tsy azo, mampihazohazo" },
+  { "theme": "hevitra", "texte": "Ny hevitra tsy azo raha tsy amin'olombelona" },
+
+  { "theme": "isa", "texte": "Andro iray toa zato" },
+  { "theme": "isa", "texte": "Raha måhay manan-droa, fa raha tsy mahay votso-droa" },
+  { "theme": "isa", "texte": "Lasa ny kipikipy zato, vao tonga ny voron-tsara dia" },
+
+  { "theme": "jamba", "texte": "Soro-baton'ilay jamba, voa vao mihilana" },
+  { "theme": "jamba", "texte": "Jamba mifampitantana, ka any an-kady no iafarany" },
+  { "theme": "jamba", "texte": "Miasa jamba rafozana, ka herim-po very maina" },
+  { "theme": "jamba", "texte": "Jamba milomano, ka izay idonan'ny loha no lakarana" },
+  { "theme": "jamba", "texte": "Jamba mitanin'andro, finaritry ny hafanany, fa tsy mahita ny famirapiratany" },
+
+  { "theme": "kabary", "texte": "Teny zato, kabary arivo, fa iray ihany no marina" },
+  { "theme": "kabary", "texte": "Ny adin-kabary toy ny don-tany sy kapo-tandroka" },
+  { "theme": "kabary", "texte": "Mpikabary maloto nify, ny fiasana indray no tay diovina" },
+  { "theme": "kabary", "texte": "Kevoka tahaka ny tovolahy mikabary, ka very ny androantokon-kevitra" },
+  { "theme": "kabary", "texte": "Kabary ambony vavahady, ka ny mpanao politika no mahazo aloha" },
+  { "theme": "kabary", "texte": "Kabary am-panambadiana, ka raha mahay voninahitra lolohavina, raha tsy mahay tsiny mandra-maty" },
+    { "theme": "kamo", "texte": "Kamo mindrana angady, ka aza mahita anic aho" },
+  { "theme": "kamo", "texte": "Kamolahy be tenda, ka mangatak'andro hamerenan-trosa" },
+
+  { "theme": "kary", "texte": "Ny kary no nangalatr'akoho, ka ny saka no voatapa-drambo" },
+  { "theme": "kary", "texte": "Akoho tia ady, ka mankaloza ny kary" },
+  { "theme": "kary", "texte": "Miharihary tahaka ny kary an'efitra" },
+
+  { "theme": "katsaka", "texte": "Papangolahy anaty katsaka, izay mivoaka babany avokoa" },
+  { "theme": "katsaka", "texte": "Ankifonofono toy ny varo-katsaka amam-bolony" },
+  { "theme": "katsaka", "texte": "Katsaka, tsaramaso, voanjobory, hanina harivariva mampatory" },
+  { "theme": "katsaka", "texte": "Katsaka anaty lapoaly, ka izay tsy mahatanty mipitika" },
+
+  { "theme": "ketsa", "texte": "Ny tay ampy ketsa mivezivezy, ny very ondry manara-morona" },
+  { "theme": "ketsa", "texte": "Gisalahy homan-ketsa, ka izy mangalatra indray nó avo vava" },
+  { "theme": "ketsa", "texte": "Santatra am-bavarano, fa ny manetsa be mbola ho-avy-" },
+  { "theme": "ketsa", "texte": "Rehefa mety hono ny atao, ny sahobakaka aza mampidi-dranon-ketsa" },
+
+  { "theme": "kibo", "texte": "Ny tsinay tsy mba vatsy, ny kibo tsy mba lamosina" },
+
+  { "theme": "kilema", "texte": "Saonjo iray lohasaha, tsy ilaozan izay mamarara" },
+  { "theme": "kilema", "texte": "Indro kely hoy ny mpandrafitra" },
+  { "theme": "kilema", "texte": "Volana imaso, tsy mba kilema" },
+
+  { "theme": "kisoa", "texte": "Vavan-kisoa misy sira, ka tokinao hihinana azy" },
+  { "theme": "kisoa", "texte": "Aza manao lalan-kitan-kisoa" },
+  { "theme": "kisoa", "texte": "Ny alikan'i Botsy enjehina, fa ny kisoa lafo vidy" },
+
+  { "theme": "kitay", "texte": "Ratsaramiangola no lena fividy kitay, ka Rabozimanga no didi-maso amin'ny setroka" },
+  { "theme": "kitay", "texte": "Manaram-po fahazaza, ka maka kitay fotsy volo" },
+  { "theme": "kitay", "texte": "Afaka adidy amin'ny fatana aho, fa nandroso kitay tsy nirehitra" },
+
+  { "theme": "lainga", "texte": "Ny lainga toy ny salaka, ka ny tompony ihany no afatony" },
+  { "theme": "lainga", "texte": "Ny marina mitavozavoza, tsy mahaleo ny lainga tsara lahatra" },
+  { "theme": "lainga", "texte": "Aleo mifanena amin'ny mpamosavy, toy izay mifanena amin'ny mpandainga" },
+  { "theme": "lainga", "texte": "Ny lainga toy ny vary aloha, mahafatra-po, fa tsy mahavita taona" },
+  { "theme": "lainga", "texte": "Lainga marivo-tototra, ka ahelezin'ny akoho tokan'anaka" },
+
+  { "theme": "lalao", "texte": "Diavolan-ko lava, ny lalao mbola ho ela" },
+
+  { "theme": "loha", "texte": "Te hifidy ny lohany, nefa matahotra ny masony" },
+  { "theme": "loha", "texte": "Vary lena voatoto, ka samy te ho lohany" },
+  { "theme": "loha", "texte": "Mandrarak'ilo mby an-doha" },
+  { "theme": "loha", "texte": "Beloha mandeha an'ady, ka mitonon-tena amin'ny tsy antony" },
+
+  { "theme": "landy", "texte": "Saro-tiavina toa landy mohaka" },
+  { "theme": "landy", "texte": "Tranon-dandy, ka ao anatiny vao manatevina tapaka" },
+  { "theme": "landy", "texte": "Fihavanan-dandy, ka ny madilana tsy maito, ary ny malemy tay" },
+
+  { "theme": "lanitra", "texte": "Be famaritra tahaka ny rambon'osy, ka ny lanitra tay hianjera no tohanana" },
+  { "theme": "lanitra", "texte": "Avo ny lanitra ka tsy takatra" },
+
+  { "theme": "loza", "texte": "Nandalo ramaka, dia may ny Tanana" },
+  { "theme": "loza", "texte": "Rafotsibe naka rafy, ka naka loza ho an'ny tena" },
+  { "theme": "loza", "texte": "Raha avy ny loza, patsa iray tsy omby vava" },
+  { "theme": "loza", "texte": "Ny soa atao levenam-bola, ny ratsy atao loza mihantona." },
+
+  { "theme": "mahantra", "texte": "Izay manome ny mahantra, mampisambotra an' Andriamanitra" },
+  { "theme": "mahantra", "texte": "Mahantra be fiantrana, ka ifoteran'ny alahelon'ny sasany" },
+    { "theme": "mahay", "texte": "Izay tsy mahay sobika, mahay fatram-bary" },
+  { "theme": "mahay", "texte": "Raha mahay manan-droa, fa raha tay mahay votso-droa" },
+
+  { "theme": "mangidy", "texte": "Tsy misy mangidy tahaka ny tangena, fa rehefa teny ierana telina ihany" },
+  { "theme": "mangidy", "texte": "Fatra-pifidy ny manganana, ka sendra ny mangidy tsy telina" },
+
+  { "theme": "marary", "texte": "Fanondro iray no maharary, ka ny tena rehetra no savihiny avokoa" },
+  { "theme": "marary", "texte": "Mandeha ho azy tahaka ny tain'ny marary" },
+  { "theme": "marary", "texte": "Tanora be sondrotraina, mety ho faty alohan'ny marary" },
+  { "theme": "marary", "texte": "Ava tafandry mandry manan'aretina" },
+  { "theme": "marary", "texte": "Ny marary andrianina, ny tsara fanahy mamono masoandro" },
+
+  { "theme": "marina", "texte": "Fisaka ny marina ka saro-tadiavina" },
+  { "theme": "marina", "texte": "Ny marina toy ny vato am-balam-parihy, raha tayhitan'ny angady lohataona, hitan'ny antsy raha fararano" },
+  { "theme": "marina", "texte": "Ny marina mitavozavoza, tsy mahaleo ny lainga tsara lahatra" },
+  { "theme": "marina", "texte": "Ny marina tsy mba maty" },
+
+  { "theme": "maso", "texte": "Didi-maso asiam-panafody, mahareta fa hanana ny soa" },
+  { "theme": "maso", "texte": "Maso voan-tsakay, ka ny sisa no tsy atao intsony" },
+  { "theme": "maso", "texte": "Te hifidy ny lohany, nefa matahotra ny masony" },
+  { "theme": "maso", "texte": "Ny maso mijery tsy mitondra mody" },
+  { "theme": "maso", "texte": "Toy ny voamason-tsokina, ka ny kely ananana no ahiratra" },
+  { "theme": "maso", "texte": "Didi-maso tsura ondana, ka tafandry mandry manan'aretina" },
+
+  { "theme": "masoandro", "texte": "Aza manao toy ny masoandro ririnina, manjombona andro hihaonana, fa aleo toy ny masoandro be lohataona, tsy mba manam-pahasosorans" },
+  { "theme": "masoandro", "texte": "Aza manao toy ny masoandro any antsinanana, ny avo ihany no itaingenana, fa manaova toy ny masoandro any andrefana, izay mivoha varavarana tsidihana avokoa" },
+  { "theme": "masoandro", "texte": "Mahatsara vahiny toy ny takariva mena masoandro" },
+
+  { "theme": "maty", "texte": "Ny anongotsongoana ny maty, tahotry ny handevim-belona" },
+  { "theme": "maty", "texte": "Tsy mino maty raha tsy avy mandevina" },
+  { "theme": "maty", "texte": "Velona tsy norarahiana, ka maty vao hoe: ramalala" },
+  { "theme": "maty", "texte": "Aleo maty rahampitso, toy izay maty androany" },
+  { "theme": "maty", "texte": "Ataovy toy ny tantely, maty mamela mamy" },
+  { "theme": "maty", "texte": "Izay sahy maty mifono lamba mena" },
+
+  { "theme": "mindrana", "texte": "Mindrana angady fahavaratra, maniraka ny tompony hiasa" },
+
+  { "theme": "mpamosavy", "texte": "Mpamosavy milevina amoron-dalana, ka mahatantesa valin-kitsaka" },
+  { "theme": "mpamosavy", "texte": "Mpamosavy malemy, ka ny ao an-trano ihany no aripaka" },
+  { "theme": "mpamosavy", "texte": "Aza faly am-panaovan-dratsy toa mpamosavy" },
+  { "theme": "mpamosavy", "texte": "Mpamosavy natakalo omby mahery, lasa ny loza, fa tonga ny atambo" },
+
+  { "theme": "mpanan-karena", "texte": "Mpanan-karena mahihitra, mihary ho an'ny mpandevina" },
+  { "theme": "mpanan-karena", "texte": "Mpanan-karena mahihitra, tsy tompony fa mpiandry entana" },
+
+  { "theme": "mpanefy", "texte": "Samy zanaky ny mpanefy ka tsy hifampidera taim-by" },
+  { "theme": "mpanefy", "texte": "Tefy tanimanga, ka aleo tovonana, toy izay anesorana" },
+
+  { "theme": "namana", "texte": "Ny namana tsara, manoatra noho ny rahalahy" },
+  { "theme": "namana", "texte": "Mahita ny akanga tsara soratra, ka manary ny akoho taman-trano" },
+  { "theme": "namana", "texte": "Aza ny namanao no hifaninananao, fa ny tsara vitanao omaly" },
+  { "theme": "namana", "texte": "Aza manao toy ny ranon'Ikopa, ka tonga namana vao mavomavo" },
+  { "theme": "namana", "texte": "Lazao ahy ny namanao, dia holazaiko ny toetranao" },
+
+  { "theme": "nenina", "texte": "Ny nenina tsy eo aloha hananatra, fa aoriana handatsa" },
+  { "theme": "olona", "texte": "Olona iray no nangalatra akoho, ka Alasora iray vohitra no voaendrikedrika" },
+  { "theme": "olona", "texte": "Ny olona no manitsa-bazimba, ka ny akoho no ahanton-doha" },
+  { "theme": "olona", "texte": "Olombelo tsy akoho" },
+  { "theme": "olona", "texte": "Aleveno im-pito mandifotr'olona" },
+
+  { "theme": "ombalahy", "texte": "Adin'ombalahin'ny mpianakavy, ny resy tsy akoraina, ny mandresy tsy hobiana" },
+  { "theme": "ombalahy", "texte": "Ombalahy resy an'ady, ka mifiaka ny antsoromaina" },
+
+  { "theme": "omby", "texte": "Ny omby indray mandry, tsy indray mifoha" },
+  { "theme": "omby", "texte": "Aleo enjehin'ny omby masiaka, toy izay enjehin'ny eritreritra" },
+  { "theme": "omby", "texte": "Raha maty aho, matesa rahavana, raha maty rahavana, matesa ny omby" },
+  { "theme": "omby", "texte": "Voa roa tahaka ny tain'omby natsetsin-dava-bary" },
+  { "theme": "omby", "texte": "Aza manao varotr'omby anaty ambiaty" },
+  { "theme": "omby", "texte": "Mpiandry omby volavita, tsy tompony fa mpamerin-doha" },
+  { "theme": "omby", "texte": "Ny zanak'omby tsy amplanarin-domano" },
+  { "theme": "omby", "texte": "Imandrindrano no matavy omby, ka Analamanga no telo saoka" },
+  { "theme": "omby", "texte": "Ny omby mahia tsy lelafin'ny namany" },
+  { "theme": "omby", "texte": "Ny ana-dray aman-dreny toy ny tsipak'ombalahy, raha tsy mahavoa mahafanina, fa raha mahavoa mahafaty" },
+  { "theme": "omby", "texte": "Tandrok'ombalahy, sady haingo no fiarovana" },
+  { "theme": "omby", "texte": "Aza mitsentsitra toa dinta homan'omby" },
+  { "theme": "omby", "texte": "Ombivavý teren-dronono, ny hafa razana no voky aloha" },
+  { "theme": "omby", "texte": "Voky maraina tahaka ny omby amidy" },
+  { "theme": "omby", "texte": "Terak'omby fahavaratra, ka sady lalao no harena" },
+  { "theme": "omby", "texte": "Atoandro fitery ronono, ka ilaozan'ny omby mihahaka" },
+  { "theme": "omby", "texte": "Maro ny omby, fa ny sada no meva" },
+  { "theme": "omby", "texte": "Tsy misy lehibe toy ny omby, fa raha sendra tsingala maty ihany" },
+  { "theme": "omby", "texte": "Tery omby ririnina, ka atao izay tsy hahabotry ny zanany, sy tsy hampahia ny reniny" },
+
+  { "theme": "ondry", "texte": "Aza atositosika ny ondry borty, fa tsy fantatra izay hanao kambana" },
+  { "theme": "ondry", "texte": "Tsy ampy ketsa mivezivezy, very ondry manara-morona" },
+  { "theme": "ondry", "texte": "Ondrilahin'Ambohimangidy, ka tonga soa vao latsa-bidy" },
+
+  { "theme": "orana", "texte": "Mpivaro-drano tratr'orana, ka voan'ny asa fanaony" },
+  { "theme": "orana", "texte": "Tsy ny oran-dasa no anjarain-tsarotro, fa ny mbola ho avy" },
+
+  { "theme": "papango", "texte": "Papangolahy anaty katsaka, ka izay mivoaka babany avokoa" },
+  { "theme": "papango", "texte": "Akohokely lasam-papango, ka misidina ambony indray vao tra-pahoriana" },
+
+  { "theme": "patsa", "texte": "Raha avy ny loza, patsa iray tsy omby vava, tain'akoho mahatafitohina" },
+  { "theme": "patsa", "texte": "Takalom-patsa vidim-pihinanana" },
+
+  { "theme": "rafotsibe", "texte": "Rafotsibe misambo-balala, ka ny valala tsy azo, ny andilana tapaka" },
+  { "theme": "rafotsibe", "texte": "Rafotsibe naka rafy, ka naka loza ho an'ny fena" },
+  { "theme": "rafotsibe", "texte": "Rafotsibe leom-boan'anana, ka tsy tia zava-boribory" },
+  { "theme": "rafotsibe", "texte": "Rafotsibe leon-trandraka, ka matahotra ny vodi-kifafany" },
+  { "theme": "rafotsibe", "texte": "Rafotsibe leon-koditra, ka tsy te hijery omby velona" },
+  { "theme": "rafotsibe", "texte": "Rafotsibe lavo an-tambiazina, ka raha tafarinadia mitsipon-tsindretra" },
+  { "theme": "rafotsibe", "texte": "Mba manan-kantenaina tahaka an-drafotsibe nandevina eran'ambatry" },
+
+  { "theme": "rafozana", "texte": "Ny hovadiana betsaka, fa ny ho-rafozanina no tsy misy" },
+  { "theme": "rafozana", "texte": "Arahabarabao ny mpandalo, fa tsy fantatra izay ho rafozana" },
+  { "theme": "rafozana", "texte": "Miasa jamba rafozana, herim-po very foana" },
+  { "theme": "rafozana", "texte": "Vinantolahy tonga rafozana, akoho iray no vonoina, ka antsy fito no ahetsiketsika" },
+  { "theme": "rafozana", "texte": "Manalasala toa rafozan-doza: omena ny manta, tsy omby vilany, omena ny masaka sisa tsy lany" },
+  { "theme": "rafozana", "texte": "Raha tiana ny vady, ny rafozana no tsinjovi-mandeha" },
+  { "theme": "rafozana", "texte": "Dedaka tonga rafozana, akohokely ka indramam-panaky" },
+  { "theme": "rafozana", "texte": "Sahobakaka mamangy rafozana, ny mpamangy mototra, ny vangiana mototra" },
+
+  { "theme": "rahalahy", "texte": "Aza manao vain-drahalahy tsy mba maharary" },
+  { "theme": "rahalahy", "texte": "Mpirahalahy mian'ala, Izy tokiko, izaho tokiny" },
+  { "theme": "rahalahy", "texte": "Ny sakaiza tsara, manoatra noho ny rahalahy" },
+
+  { "theme": "rambo", "texte": "Androngo an'asa, ka samy miaro ny rambony tay ho tapaka" },
+  { "theme": "rambo", "texte": "Namono biby tsy nahafaty, ka ifoteran'ny rambony" },
+  { "theme": "rambo", "texte": "Ny kary no manao ny ataony, ka ny saka no voatapa-drambo" },
+  { "theme": "rambo", "texte": "Be famaritra toa rambon'osy" },
+  { "theme": "randrana", "texte": "Aza mitomany randrana tsy manendrika ny tena" },
+  { "theme": "randrana", "texte": "Ny natao handrandrana indray ve no hanafenana ny loha sola?" },
+  { "theme": "randrana", "texte": "Tsara loha ka endrehin-drandrana" },
+
+  { "theme": "rano", "texte": "Ny olombelona toy ny amalona an-drano, ka be siasia" },
+  { "theme": "rano", "texte": "Horakoraka ny an'ny sahona, fa ny tsiboboka no tompon'ny rano" },
+  { "theme": "rano", "texte": "Sotro ranon'alika, tsy hetaheta fa hasomparana" },
+  { "theme": "rano", "texte": "Ataovy fitia-dranon'erika, madini-pihavy fa mahatondra-drano" },
+  { "theme": "rano", "texte": "Nody ventiny ny rano natsakaina" },
+  { "theme": "rano", "texte": "Sira latsaka an-drano, ka tsy himpody intsony" },
+  { "theme": "rano", "texte": "Mitsaha-ketrika toy ny sosoa voatapo-drano" },
+  { "theme": "rano", "texte": "Mpivaro-drano trair'orana, ka tratry ny nataony ihany" },
+  { "theme": "rano", "texte": "Tsobo-dranon-dRamiangaly, raha marivo irobohana, raha lalina, ihemorana" },
+  { "theme": "rano", "texte": "Fitia savony, tiana fa avalana rano" },
+  { "theme": "rano", "texte": "Santaira am-bavarano, ny manetsa be mbola ho avy" },
+  { "theme": "rano", "texte": "Tokam-po tahaka ny siny, tsy manam-po afa-tsy rano" },
+  { "theme": "rano", "texte": "Ny erikerika manatondra-drano" },
+  { "theme": "rano", "texte": "Sotro ranon'alika, farany vao misy ventiny" },
+  { "theme": "rano", "texte": "Sotro ranon'akoho, ka izay kely azo no andrandraina" },
+  { "theme": "rano", "texte": "Saro-tiavina toa rano mangatsika, raha sotroina be, loatra mankarary kibo" },
+  { "theme": "rano", "texte": "Aza manao tahaka ny ranon'Ikopa, ka tonga namana vao mavomavo" },
+  { "theme": "rano", "texte": "Reniranon'i Betsiboka, tondraka sasak'alina, fa ritra maneno akoho" },
+  { "theme": "rano", "texte": "Be tsy mahafak'nostaheta tahaka ny ranomasina" },
+  { "theme": "rano", "texte": "Sotro ranon'ny mahantra, tay ala hetaheta fa fanampin-tsakafo" },
+  { "theme": "rano", "texte": "Ranom-potaka aza manonja, koa maika fa ranomasina" },
+
+  { "theme": "ranomaso", "texte": "Tsy mety ny manao ranomaso manetsi-keloka, ka ny mamono indray no mamonjy fandriana, ary ny mamo indray no miantso polisy" },
+  { "theme": "ranomaso", "texte": "Aza manao ranomaso tay miaraka amam-paty" },
+  { "theme": "ranomaso", "texte": "Aza manao ranomaso teren'ny setroka" },
+
+  { "theme": "ratsy", "texte": "Tay misyendroka ny ratsy" },
+  { "theme": "ratsy", "texte": "Aza fly ain-panaovan-dratsy toa mpamosavy" },
+  { "theme": "ratsy", "texte": "Aza mitomany handatsak'aina toa bala" },
+  { "theme": "ratsy", "texte": "Ny tareby ratsy no tsy azo ovaina, fa ny toetra ratsy azo ovaina" },
+  { "theme": "ratsy", "texte": "Tsy keiy lalana ny ratsy" },
+  { "theme": "ratsy", "texte": "Ny soa atao levenam-bola, ny ratsy atao loza mihantona" },
+  { "theme": "ratsy", "texte": "Ratsy tarehy mangata-bady, ka ny anaran-drainy no entina mangataka" },
+
+  { "theme": "ray aman-dreny", "texte": "Ny zanaka no mahafoy ray aman-dreny, fa ny ray aman-dreny tsy mahafoy zanaka" },
+  { "theme": "ray aman-dreny", "texte": "Ny ray aman-dreny no masoandro amam-bolana, ka lolohavina an-tampon'ny loha" },
+  { "theme": "ray aman-dreny", "texte": "Ny manan-dray no anarina, ka ny kamboty no mahazo aloha" },
+  { "theme": "ray aman-dreny", "texte": "Ny heloky ny ray tsy heloky ny zanaka" },
+
+  { "theme": "razana", "texte": "Raha razana tsy hitahy, fohazy hihady vomanga" },
+  { "theme": "razana", "texte": "Tonga tsy nantsoina, nasesiky ny razana" },
+  { "theme": "razana", "texte": "Aza manalokaloka toy ny razana tsy hitahy" },
+
+  { "theme": "ririnina", "texte": "Toy ny mitari-drano ririnina, miala amin'izay nitoerany fa tsy tonga amin'izay alehany" },
+  { "theme": "ririnina", "texte": "Aza manao toy ny masoandro ririnina, manjombona andro hihaonana, fa aleo toy ny masoandro be lohataona, tsy mba manam-pahasosorana" },
+  { "theme": "ririnina", "texte": "Mamantana tany founa toy ny havandra tonga ririnina" },
+  { "theme": "ririnina", "texte": "Fananolahy za-dririnina, ka tsy miraika amin'izay tora-bato" },
+  { "theme": "ririnina", "texte": "Zatra ny lalan-dririnina, ka manao hitsin-dalana fahavaratra" },
+  { "theme": "ririnina", "texte": "Tsy mena mivadika tahaka ny andro ririnina" },
+  { "theme": "ririnina", "texte": "Fodilahy ririnina, ka mitovy volo amin'ny sorohitra" },
+
+  { "theme": "rivotra", "texte": "Toy ny rivotra ankadilalana, ny avy avy, moa ny tsy avy misesika" },
+  { "theme": "rivotra", "texte": "Izay mamafy rivotra, mijinja tadio" },
+  { "theme": "rivotra", "texte": "Ny hazo mirona, tsy mba lavon-drivotra" },
+  { "theme": "rivotra", "texte": "Zozoro anaty farihy, ka raha tsofin'ny rivotra miara-miraika" },
+
+  { "theme": "ronono", "texte": "Trano bongo misy ronono, ka sarotra atao malahelo" },
+  { "theme": "ronono", "texte": "Tsy mety raha tai-dronono mandroatra" },
+  { "theme": "ronono", "texte": "Atoandro fitery ronono, ka ilaozan'ny omby mihahaka" },
+
+  { "theme": "saha", "texte": "Voarabe endriky ny saha, miandrandra, voninahitry ny lanitra, miondrika fahazavan'ny tany" },
+  { "theme": "saha", "texte": "Voarube midoroboka endriky ny saha, ka izay tandindominy manga, izay alofany mavana" },
+  { "theme": "saha", "texte": "Aza ny lohasaha mangina no jerena, fa Andriamanitra an-tampon'ny loha" },
+  { "theme": "sahirana", "texte": "Faly sahirana toy ny akohokely notsipazam-potsimbary" },
+  { "theme": "sahirana", "texte": "Sahiran-dava tahaka ny rafozana tonga vinanto, ka manadino ny hanitra tokony hampitaina." },
+
+  { "theme": "sahobakaka", "texte": "Reheïa mety ny atao, ny sahobakaka aza mampidi-drano-ketsa" },
+  { "theme": "sahobakaka", "texte": "Mitaintain-dava toy ny sahobakaka ambodi-riana" },
+
+  { "theme": "sahona", "texte": "Horakoraka ny an'ny sahona, fa ny tsiboboka no tompon'ny rano" },
+  { "theme": "sahona", "texte": "Malaza tsy ihinanana tahaka ny vilian-tsahona" },
+  { "theme": "sahona", "texte": "Sondrion-kira tahaka ny sahona, ku tsy mahita ny fahavalo manatona." },
+
+  { "theme": "saina", "texte": "Tanety lava misy isainana" },
+  { "theme": "saina", "texte": "Ny alina mitondra fisainana" },
+  { "theme": "saina", "texte": "Aleo saina mahiratra, toy izay vola be am-bata" },
+
+  { "theme": "saka", "texte": "Aza mivarotra saka be loha" },
+  { "theme": "saka", "texte": "Ny kary no manao ny ataony, ka ny saka no voatapa-drambo" },
+  { "theme": "saka", "texte": "Aza matoky saka fa trondro ny laoka" },
+  { "theme": "saka", "texte": "Nofon-kena an-tanan-tsaka, afoizo fa tsy hiverina intsony" },
+  { "theme": "saka", "texte": "Aza manao hata-dava tahaka ny saka" },
+  { "theme": "saka", "texte": "Saka manao maloto ambony vatolampy, ny atao vita ihany, fa ny hanotofana azy no tsy misy" },
+  { "theme": "saka", "texte": "Aza manao hevi-boalavo, ka saka matory no alam-bolombava Hena an-tanan-tsaka, ka afoizo fa an-tanan-tompony" },
+  { "theme": "saka", "texte": "Hena an-tanan-tsaka, ka afoizo fa an-tanan-tompony" },
+
+  { "theme": "sakafo", "texte": "Ny eo am-bilia tsy lany, ny any am-bilany takarina" },
+  { "theme": "sakafo", "texte": "Teny soa sakafo, vava ratsy adidy" },
+
+  { "theme": "sakaiza", "texte": "Mandefona ivoho tahaka ny sakaiza manody" },
+  { "theme": "sakaiza", "texte": "Ny sakaiza tsara manoatra noho ny rahalahy" },
+  { "theme": "sakaiza", "texte": "Ankizy nilaozan-tsakaiza, ka milalao vovoka irery" },
+
+  { "theme": "sakay", "texte": "Sakay sy voan-tsiperifery, ka samy mitondra ny ngidiny ho azy" },
+  { "theme": "sakay", "texte": "Maso voan-tsakay, ka ny sisa no tsy atao intsony" },
+
+  { "theme": "salaka", "texte": "Ny lainga toy ny salaka, ka ny tompony ihany no afatony" },
+
+  { "theme": "saonjo", "texte": "Saonjo iray lohasaha, tsy ilaozan'izay mamarara" },
+  { "theme": "saonjo", "texte": "Aza manao fanirin-tsaonjo, ka ny mamelana indray no lazaina ho mandoza" },
+
+  { "theme": "sarotra", "texte": "Aleo mifanao sarotra hihavanana amin'ny ela, toy izay mifanao mora hiadiana amin'ny farany" },
+  { "theme": "sarotra", "texte": "Ny mitondra tehina mora, fa ny mitondra teny sarotra" },
+  { "theme": "sarotra", "texte": "Ny lainga mora atentina, fa sarotra ialana" },
+
+  { "theme": "setroka", "texte": "Ratsaramiangola no lena fividy kitay, ka Rabozimanga no didi-maso amin'ny setroka" },
+  { "theme": "setroka", "texte": "Aza manao ranomaso teren-tsetroka" },
+  { "theme": "setroka", "texte": "Malaza ho setroka, nefu tsy mihoa-bovonana" },
+
+  { "theme": "sikidy", "texte": "Sikidy mila voatsihary, ka mampandihy ny marary" },
+  { "theme": "sikidy", "texte": "Manao azy ho zanaky ny mpisikidy, ka mihevitra ny tenany tsy ho faty" },
+
+  { "theme": "siny", "texte": "Tokam-po tahaka ny siny, tsy manam-po afa-tay rano" },
+
+  { "theme": "sira", "texte": "Sira latsaka an-drano, ka afoizo fa tsy himpody intsony" },
+  { "theme": "sira", "texte": "Izay manan-tsira mahay mahandro" },
+
+  { "theme": "soa", "texte": "Aza manso sou tapany" },
+  { "theme": "soa", "texte": "Ny soa atao levenam-bola, ny ratsy atao loza mihantona" },
+  { "theme": "soa", "texte": "Fahasoavana hiditra varavarana ve hotohanana fanoto" },
+
+  { "theme": "sokina", "texte": "Mason-tsokina ka izay kely ananana no ahiratra" },
+  { "theme": "sokina", "texte": "Tapi-dalan-kaleha tahaka ny sokina nanani-bato" },
+
+  { "theme": "sola", "texte": "Sola miloloha voatavo, ka tafaray samy malama" },
+  { "theme": "sola", "texte": "Ny handrandrana indray ve no anafenana loha sola" },
+  { "theme": "sola", "texte": "Danik'andro mamaky loha sola" },
+
+  { "theme": "sotro", "texte": "Mateti-pihavy toa sotrokely" },
+
+  { "theme": "tadio", "texte": "Izay mamafy rivotra, mijinja tadio" },
+
+  { "theme": "tafika", "texte": "Tsy takona afenina toy ny tafika andrefan-tanana" },
+
+  { "theme": "tahotra", "texte": "Miarahaba mamba, tsy fitia fa tahotra" },
+  { "theme": "tahotra", "texte": "Ny kely no manaiky, manaiky amin-tahotra" },
+  { "theme": "taitra", "texte": "Tsy mety raha tai-dronono mandroatra" },
+  { "theme": "taitra", "texte": "Taitra ny olona tsy mba taitra, ka taitra irery vao mamaky takotra" },
+
+  { "theme": "takalo", "texte": "Mivezivezy toy ny firaka atakalo" },
+  { "theme": "takalo", "texte": "Takalom-patsa vidim-pihinanana" },
+
+  { "theme": "takatra", "texte": "Takatra amorom-parihy, tsy matory fa miero-panahy" },
+
+  { "theme": "takotra", "texte": "May loha tsy mba mihinana tahaka ny takotra" },
+  { "theme": "takotra", "texte": "Taitra ny olona tsy mba taitra, ka taitra irery vao mamaky takotra" },
+
+  { "theme": "tanana", "texte": "Mpituri-bato vilam-bava, ka hafa ny tondroin'ny vava, moa hafa ny tondroin'ny tanana" },
+  { "theme": "tanana", "texte": "Bibilava azon ankizy, ka tsy tanana handrangotra, tsy tongotra hitsipaka" },
+  { "theme": "tanana", "texte": "Aza mitarain-tana-miepaka" },
+  { "theme": "tanana", "texte": "Tsy sitrapon'ny antsy no hikapa taola-mahery, fa asesiky ny tanana-mandrasa" },
+
+  { "theme": "tandroka", "texte": "Tsy misy tandroka ny ratsy" },
+
+  { "theme": "tanimena", "texte": "Tanimena mirehitra, ka tsy azo afenina" },
+  { "theme": "tanimena", "texte": "Katsaka an-tanimena, ka ny baby kambana tsy misy, fa zara raha mahavelon-tena" },
+
+  { "theme": "tanora", "texte": "Tanora ratsy fihary, ka antitra vao ratsy laoka" },
+  { "theme": "tanora", "texte": "-bady tanora, ka manome zara ho an'ny sasany" },
+  { "theme": "tanora", "texte": "Sandry be tsy hery, fahatanorana tsy ody faty" },
+  { "theme": "tanora", "texte": "Tanora be sondrotr'aina, mety ho faty alohan'ny marary" },
+
+  { "theme": "tantely", "texte": "Maty mamela mamy toy ny tantely" },
+  { "theme": "tantely", "texte": "Tantely tapa-bata, ka ny fo manolotra no enti-mameno azy" },
+  { "theme": "tantely", "texte": "Tantely afa-drakotra, ka anjakan'ny adala" },
+  { "theme": "tantely", "texte": "Tantely amam-bahona ny fiainana" },
+
+  { "theme": "tany", "texte": "Tanin'andriana tian-konenana, ka ny satan'andriana tsy arahina" },
+  { "theme": "tany", "texte": "Ny tany mena tsy mirehitra" },
+  { "theme": "tany", "texte": "Ny hazo no vanon-ko lakana, ny tany naniriany no tsara" },
+  { "theme": "tany", "texte": "Tsy ny tany no fady, fa ny vavam-bahoaka" },
+  { "theme": "tany", "texte": "Amberivatry maniry amin'ny tany mena, ka tsy maintsy maka volon-tany" },
+  { "theme": "tany", "texte": "Mamanta-tany foana toy ny havandra ririnina" },
+
+  { "theme": "taolana", "texte": "Fihavanan'amboa, ka ravan'ny taolana iray" },
+  { "theme": "taolana", "texte": "Tsy sitrapon'ny antsy ny hikapa ny taola-mahery, fa asesiky ny tanana-mandrasa" },
+
+  { "theme": "tapotapohany", "texte": "Tapotapohan'ny manam-pahaizana, ka eny Ankatso avy no mitondra solaitra" },
+  { "theme": "tapotapohany", "texte": "Tapotapoham-pahasoavana, ka mibaby kisoa mita rano" },
+
+  { "theme": "tarehy", "texte": "Arakara-tarehy voa-javatra" },
+  { "theme": "tarehy", "texte": "Ny tarehy no ratsy, ka ny volo no aolakolana" },
+  { "theme": "tarehy", "texte": "Ny tarehy ratsy tsy azo ovana, fa ny toetra ratsy azo ovana" },
+  { "theme": "tarehy", "texte": "Ratsy tarehy maka vady, ny anarum-dray no enti-mangataka" },
+  { "theme": "tarehy", "texte": "Tsara tarehy petak'orona, voatondro iray no tsinjny" },
+
+  { "theme": "tena", "texte": "Aza mandrora mitsilany, ka hahavoa tena" },
+  { "theme": "tena", "texte": "Ny mitondra tehina no mora, fa sarotra ny mitondra tena" },
+
+  { "theme": "teny", "texte": "Aza manao kobaka am-bava, na volana an-tenda, ka hatreo no ho miakatra ihany" },
+  { "theme": "teny", "texte": "Raha lava ny ahitra very ny kisoa, raha lava ny teny very ny soa" },
+  { "theme": "teny", "texte": "Teny soa sakafo, vava ratsy adidy" },
+  { "theme": "teny", "texte": "Ny teny toy ny atody, ka raha foy manan'elatra" },
+  { "theme": "teraka", "texte": "Naniry zaza katera-dahy" },
+  { "theme": "teraka", "texte": "Ny anambadian-kiterahana, ny hiterahan-ko dimby" },
+  { "theme": "teraka", "texte": "Izay tia mahafoy, izay tiana ainoizana ny tay foy Tia randram-bao ka bangon-drazana no ahilika" },
+
+  { "theme": "tody", "texte": "Ny tody tsy misy, fa ny atao no miverina" },
+  { "theme": "tody", "texte": "Ny todim-paty aza misy, fa ny todim-pitia manodiava" },
+
+  { "theme": "toerana", "texte": "Ondrilahin' Ambohimangidy, tonga son vao intsa-bidy Tapia tsy miakatr'Imerina, Amberivatry tsy midina Imamo" },
+  { "theme": "toerana", "texte": "Manan-jara mantsy ny eny Ilafy, fa manana an'Ambohitrarahaba ho famantanana" },
+  { "theme": "toerana", "texte": "Malaza ho, zanak'andriana, nefa tsy mbola niaka-drova" },
+  { "theme": "toerana", "texte": "Sahobakaka anaty kamory, ka hitoetra toa ho faty, hifindra toerana toa tsy ho velona" },
+  { "theme": "toerana", "texte": "Ny toerana nahavokisana hono tsy hijanonana ela" },
+
+  { "theme": "tokantrano", "texte": "Ataovy tahaka ny tokatranon-dandy, ao anatiny vao manatevina" },
+  { "theme": "tokantrano", "texte": "Tokstranom-boalavo, samy mikapoka izay azony" },
+  { "theme": "tokantrano", "texte": "Ny tokantrano tsy ahahaka" },
+
+  { "theme": "toko", "texte": "Toko tapevilany mitongilana, izay tsy mety arenina Nitady toko, ka sendra vato" },
+  { "theme": "toko", "texte": "Fitia tokonana, tiana ihany fa dikadikaina" },
+  { "theme": "toko", "texte": "Ny tokonana tsy afaka, ka ny rindrina no ananihana" },
+
+  { "theme": "toky", "texte": "Ny toky fitaka, fa ny atao no hita" },
+  { "theme": "toky", "texte": "Aleo matoky tapany, toy izay mangovitra erany" },
+  { "theme": "toky", "texte": "Aza manome toky tsy ho tanterahina, fa mampihena ny fatoram-pihavanana" },
+  { "theme": "toky", "texte": "Aza manome toky an-kamorana, nefa manary amin'ny ankasarotana" },
+
+  { "theme": "tongotra", "texte": "Bibilava azon'ankizy, ka tsy Tanana handrangotra, tsy tongotra hitsipaka" },
+  { "theme": "tongotra", "texte": "Toy ny tongo-bakivaky, ka sady maharary no mahamenatra" },
+  { "theme": "tongotra", "texte": "Tongotra mby an-dakana, ka tsy miverina intsony" },
+
+  { "theme": "torimaso", "texte": "Raha torimaso hono no tay taitran'aponga, fohazy fa saonodimandry" },
+
+  { "theme": "tovolahy", "texte": "Tovolahy mahita fotsim-bary, arotsahy arotsahy ihany" },
+  { "theme": "tovolahy", "texte": "Tovolahy miarin-doha, ka ny ampitso mamiratra sisa andrasana" },
+
+  { "theme": "trano", "texte": "Tranoben' Antananarivo, izay mahavita aloha no manenina" },
+  { "theme": "trano", "texte": "Antananarivo no tsara trano, ka Ivakiniadiana no sola vantony" },
+  { "theme": "trano", "texte": "Ny taon-trano tsy efan'irery" },
+  { "theme": "trano", "texte": "Zanaka fito tsy mahefehy trano, fa fanahy fito no mahafehy trano" },
+  { "theme": "trano", "texte": "Aza manao tompon-trano mihono" },
+  { "theme": "trano", "texte": "Milaza ho tsy tia nefa tsy manidy trano" },
+  { "theme": "trano", "texte": "Trano atsimo sy avaratra, izay tay mahalen-kialofana" },
+
+  { "theme": "trosa", "texte": "Taky trosa fararano, fa raha tay vola dia vary" },
+  { "theme": "trosa", "texte": "Taky trosa amin'andriana, ka ny tompony indray no manambitamby" },
+
+  { "theme": "tsena", "texte": "Badolahy miantsena, ka siramamy no atoraka alike" },
+
+  { "theme": "tsintsina", "texte": "Tsintsina mitondra vonin-tenina, ka izay eran'ny vava no entina" },
+  { "theme": "tsintsina", "texte": "Tsintsina nahazo sompanga, ka ny kibo asiana no tsy misy Rafotsibe nanenji-tsintsina, ka izaho etry, izy eny, izaho ery, izy ety" },
+
+  { "theme": "tsiny", "texte": "Ny tsiny toy ny tevan-dalina, ka raha Itsiriha-mahafanina, ianjera-mahafaty" },
+  { "theme": "tsiny", "texte": "Misoko toy ny ranom-panala ny tsiny, an-koditra" },
+  { "theme": "tsiny", "texte": "Vao mahangoly Ny tsiny toy ny rivotra, mikasika ny tena fa tsy hita endrika" },
+  { "theme": "tsiny", "texte": "Ny miteny tsy afa-tsiny hono, toy ilay petak'orona voan'ny sery, ka avo roa heny ny fahakentsonana" },
+    { "theme": "tsy fahatomombanana", "texte": "Miandry ondry zato, miambina omby arivo, tsy ilaozan'izay mania" },
+  { "theme": "tsy fahatomombanana", "texte": "Sotroben-dRatsimivanga, sady fikapohan'akoho, no fangaroana laoka" },
+  { "theme": "tsy fahatomombanana", "texte": "Saonjo iray lohasaha, tsy ilaozan izay mamarara" },
+
+  { "theme": "tsy rariny", "texte": "Fanondro iray no maharary, ka ny tena no savihiny avokoa" },
+  { "theme": "tsy rariny", "texte": "Olona iray no nangalatra akoho, ka Alasora iray vohitra novoaendrikendrika" },
+  { "theme": "tsy rariny", "texte": "Ny laona sy fanoto no miady, ka ny vary no mongo sy voaenda-damba" },
+  { "theme": "tsy rariny", "texte": "Ny olona no manitsa-bazimba, ka ny akoho no ahanton-doha" },
+  { "theme": "tsy rariny", "texte": "Ratsuramiangola no lena fividy kitay, ka Rabozimanga no didi-maso amin'ny setroka" },
+
+  { "theme": "vady", "texte": "Ny vady jerijery" },
+  { "theme": "vady", "texte": "Raha tiana hono ny vady, ny rafozana no tsinjovi-mandeha" },
+  { "theme": "vady", "texte": "Faravady anadahy" },
+  { "theme": "vady", "texte": "Misao-bady tanora, ka manome zara ho an'ny sasany" },
+  { "theme": "vady", "texte": "Ny hovadiana be ihany, fa ny horafozanina no tsy misy" },
+  { "theme": "vady", "texte": "Ny vady no tiana, ka ny rafozana no malala" },
+  { "theme": "vady", "texte": "Vadin-joky, kilalaon-jandry" },
+  { "theme": "vady", "texte": "Ratsy tarehy mangata-bady, ka ny anaran-dray no enti-mangataka" },
+  { "theme": "vady", "texte": "Toy ny adin'ny mpivady, ka tokonam-bary aza jadiana" },
+  { "theme": "vady", "texte": "Ny anambadian-kiterahana" },
+  { "theme": "vady", "texte": "Ny anambadian-kiadanana" },
+  { "theme": "vady", "texte": "Tsy misy malahelo toy ny maty vady, fa raha manitsaka afo mitsinjaka ihany" },
+  { "theme": "vady", "texte": "Vitam-bady, tsy vitan-kavana" },
+  { "theme": "vady", "texte": "Mpivady mifanara-tsaina, ka lany hatramin'ny akoho mikotrika" },
+  { "theme": "vady", "texte": "Aza midera vady mahay mandihy, fa ao ny sorony hilaza azy" },
+  { "theme": "vady", "texte": "Izay maharitra vadin'andriana, fa izay tsy maharitra vadin'Ikotokely" },
+  { "theme": "vady", "texte": "Tsy misy mahamenatra toy ny mitari-bady tsy lasam-bodiondry Adala ny manina, ka ny tompom-bady no afarana" },
+  { "theme": "vady", "texte": "Tsara vady mianjaika, miomana fa ho be fahavalo" },
+  { "theme": "vady", "texte": "Izay tsara vady mahay miresaka, fa ny vady mpamitaka,toy ny afo an-tampon-doha, ka sady mandoro no mahafaty" },
+
+  { "theme": "vahiny", "texte": "Tonga vahiny fahavaratra, ka ny mandoto trano indray no tolorana sakafo" },
+  { "theme": "vahiny", "texte": "Mahatsara vahiny toy ny takariva mena masoandro" },
+
+  { "theme": "vahoaka", "texte": "Aleo halan'andriana, toy izay halam-bahoaka" },
+
+  { "theme": "valala", "texte": "Vitsika nahazo valala: tonga ny entana, fa ny vava no tsy omby" },
+  { "theme": "valala", "texte": "Izay mena valala, izay tiana malala" },
+  { "theme": "valala", "texte": "Valalan'amboa, ka ny tompony aza tsy tia" },
+  { "theme": "valala", "texte": "Mahaiza manararaotra, fa ny valala tsy in-droa mandry am-bavahady" },
+  { "theme": "valala", "texte": "Valala ampoky ny ahitra, ka mifiaka ny antsoromaina" },
+  { "theme": "valala", "texte": "Toy ny valala voatango, ka very fanahy mbola velona" },
+  { "theme": "valala", "texte": "Sambo-balala main'andro, ka hy tsy.azoko androany, ho azoko rahampitso" },
+  { "theme": "valala", "texte": "Valala tsy an-tanana tsy atolo-jaza" },
+  { "theme": "valala", "texte": "Mifanipaka toy ny valala an-karona" },
+
+  { "theme": "valifaty", "texte": "Mamono biby tsy mahafaty, ka ifoteran'ny rambony" },
+  { "theme": "valifaty", "texte": "Ny valim-piakarana fidinana" },
+  { "theme": "valifaty", "texte": "Maso solon'ny maso, nify solon'ny nify" },
+  { "theme": "valifaty", "texte": "Toy ny sakay pilokely, ka hano aho hihinanako anao" },
+
+  { "theme": "varavarana", "texte": "Aza atao fitia varavarana, tians ihany fa atositosika" },
+  { "theme": "varavarana", "texte": "Varavarana iva tatao, ka tsy idiran'ny mpianjonanjona" },
+
+  { "theme": "varotra", "texte": "Aza mivarotra saka be loha" },
+  { "theme": "varotra", "texte": "Mpivaro-drano tratr'orana, ka voan'ny asa fanaony" },
+  { "theme": "varotra", "texte": "Ankifonofono toy ny varo-katsaka am-bolony" },
+  { "theme": "varotra", "texte": "Fatra-pandefitra toy ny mpivaro-tantely, ka ny tompony indray no milela-tanana" },
+  { "theme": "varotra", "texte": "Varotra tsy raikitra tsy atao maharatsy fihavanana" },
+  { "theme": "varotra", "texte": "Varotr'alika ka tsy hifanerena" },
+  { "theme": "varotra", "texte": "Varotry ny mananontena, ka raikitra vao tora-kovitra" },
+
+  { "theme": "vary", "texte": "Vomanga an-kady, amidy vola tsy lany, atakalo vary tsy lafo" },
+  { "theme": "vary", "texte": "Aza miteny lango imason'ny vary" },
+  { "theme": "vary", "texte": "Ny laona sy ny fanoto no miady, ka ny vary no mongo sy voaenda-damba" },
+  { "theme": "vary", "texte": "Matin-kenamaso ka nihinam-barim-boka" },
+  { "theme": "vary", "texte": "Ny lainga toy ny vary aloha: mahatra-po, fa tsy mahavita taona" },
+  { "theme": "vary", "texte": "Tsy mahafoy vola amidy takotra ka manta vary" },
+  { "theme": "vary", "texte": "Vary lena voatoto, ka samy te ho lohany" },
+  { "theme": "vary", "texte": "Taky trosa fararano, ka raha tsy vola dia vary" },
+  { "theme": "vary", "texte": "Mihinam-bary aza misy latsaka" },
+  { "theme": "vary", "texte": "Toy ny vary sy rano, ka an-tsaha tsy mifanary, an-tanana tay mifandao" },
+  { "theme": "vary", "texte": "Mitoto vary diavolana, ka maka fanahy ny akoho" },
+
+  { "theme": "vava", "texte": "Mpitari-bato vilam-bava, ka hafa ny tondroin'ny vava, moa hafa ny tondroin'ny Tanana" },
+  { "theme": "vava", "texte": "Lasan-ko vavany toa haron-tabebaka" },
+  { "theme": "vava", "texte": "Tsy maty vavany tahaka ný anjombona: mandraky ny efa babo, ka mbola izy indray no avo feo" },
+  { "theme": "vava", "texte": "Patsa iray tsy omby vava" },
+  { "theme": "vava", "texte": "Trafo-kena ome-mahery, am-bava homana, am-po mieritreritra" },
+
+  { "theme": "vay", "texte": "Toy ny vay an-kandrina, ka sady maharary no mahamenatra" },
+  { "theme": "vay", "texte": "Aza manao tery vay manta" },
+  { "theme": "vay", "texte": "Vay an-kandrina, ka sarotra afenina" },
+  { "theme": "vay", "texte": "Miharihary toy ny vay an-kandrina" },
+
+  { "theme": "vazaha", "texte": "Aza manso an'i Laborde tsy ho vazaha" },
+  { "theme": "vazaha", "texte": "Aza manao senegaly mahazo baiko" },
+  { "theme": "vazaha", "texte": "Aza manao vazaha mody miady" },
+  { "theme": "vazaha", "texte": "Vazaha matim-bavy, matin-draha nataony" },
+
+  { "theme": "vilany", "texte": "Toko tapaka, vilany mitongilana, izay tay mety arenina Vilany misarona, ka toa misy hena ihany" },
+  { "theme": "vilany", "texte": "Tsy misy manao soa tahaka ny vilany, fa rehefa lany mamy ahohoky ny sasany" },
+  { "theme": "vilany", "texte": "Aza manao toy ny vilany, ny fitorabenana efa main'ny afo, nefa ny hanina lanin'ny sasany" },
+
+  { "theme": "vinanto", "texte": "Misosososo tahaka ny vinanto tsy mahare fosa" },
+  { "theme": "vinanto", "texte": "Rafozan-doza sy vinanto tsivanona, tafaray samy varatra" },
+  { "theme": "vinanto", "texte": "Vinanto afovoan-drafozana sy vady, hiteny manan-tsiny, hananatra tsy masin-teny" },
+
+  { "theme": "vintana", "texte": "Ny harena mila vintana, fa raha tsy anjara tsy tonga" },
+  { "theme": "vintana", "texte": "Ny tarehy an-dRahiratra, fa ny vintana an-dRatsitamoraina" },
+  { "theme": "vintana", "texte": "Anjara voatendrin'ny vintana, koa dia raisina an-kafaliana" },
+  { "theme": "vintana", "texte": "Hano ny hanina, fa ny harena mila vintana" },
+
+  { "theme": "vitsika", "texte": "Vitsika nahazo valala, tonga ny entana, fa ny vava no tsy omby" },
+  { "theme": "vitsika", "texte": "Tsy misy tahaka ny vitsika, fa rehefa miray hina mahavita trano" },
+
+  { "theme": "voalavo", "texte": "Aza malahelo maty voalavo, fa ny any an-tsaha mbola hiakatra" },
+  { "theme": "voalavo", "texte": "Fanambadiam-boalavo, ka samy mikepoka izay azony" },
+  { "theme": "voalavo", "texte": "Voalavo lahy sasatry ny miaina, ka saka matory no alam-bolombava" },
+
+  { "theme": "voankazo", "texte": "Ataovy toy ny voankazo an'ala, ny mamy atelemo, ny mangidy aloavy" },
+
+  { "theme": "voatavo", "texte": "Ny olombelona toy ny voatavo, raha fotorana iray ihany" },
+  { "theme": "voatavo", "texte": "Sola miloloha voatavo, ka tafaray samy malama" },
+
+  { "theme": "voay", "texte": "Izaho ve no namono ny voay, dia ianao no hiravaka ny vanginy" },
+  { "theme": "voay", "texte": "Lainga sy fitaka tahaka ny ranomasom-boay" },
+
+  { "theme": "voky", "texte": "Ny toerana nahavokisana hono tay hijanonana ela" },
+  { "theme": "voky", "texte": "Ny Hendry mody voky, fa ny adala manesika ihany" },
+  { "theme": "voky", "texte": "Izay voky maharaka ny namany" },
+  { "theme": "voky", "texte": "Akanga mitsindroka am-batolampy, voky vao fanimpanina" },
+
+  { "theme": "vola", "texte": "Ny vola no hozatry ny fiainana" },
+  { "theme": "vola", "texte": "Anaran-tany ny Ambohimanambola, fa ny manana ihany no manana" },
+  { "theme": "vola", "texte": "Vomanga an-kady, amidy vola tsy lafo, atakalo vary tsy foy" },
+  { "theme": "vola", "texte": "Ny vola no maha-rangahy" },
+  { "theme": "vola", "texte": "Ny fitiavam-bola no fototry ny ratsy rehetra" },
+  { "theme": "vola", "texte": "Ny vola toy ny valhiny: tonga anio, lasa rahampitso" },
+  { "theme": "vola", "texte": "Ny vola fitady, ny harena fihary" },
+  { "theme": "vola", "texte": "Ny vola fitady, ny herim-po fanary" },
+  { "theme": "vola", "texte": "Ny alika jamban'ny taolana, fa ny olona no jamban'ny vola" },
+  { "theme": "vola", "texte": "Ny 'vola hono toy ny volon'orona, analana kely maharary, analana be maharary" },
+  { "theme": "vola", "texte": "Aleo very tsikalakalam-bola toy izay very tsikalakalam-pihavanana" },
+  { "theme": "vola", "texte": "Volabe tsy arahim-pitiavana, zary poizina mamono ny vatana, lasa zavona tabaka ny vongan-dranomandry" },
+
+  { "theme": "volamena", "texte": "Volamena lätsaka am-bovoka, tsy avelan'ny son tsy hihiratra" },
+  { "theme": "volamena", "texte": "Volamena notaingenam-boahangy, ka tafahaona samy mamiratra" },
+
+  { "theme": "volo", "texte": "Ny tarehy no ratsy, ka ny volo no solakolana" },
+  { "theme": "volo", "texte": "Andevolahy namosavy tompo, nahazo hena indray nanokona, fa tapa-taona niongo-bolo ihany" },
+  { "theme": "volo", "texte": "Ny ela nihetezana, lava volo" },
+  { "theme": "volo", "texte": "Singam-bolo mandavo ny vositra" },
+
+  { "theme": "vomanga", "texte": "Vomanga an-kady, amidy vola tsy lato, stakalo vary tsy foy" },
+  { "theme": "vomanga", "texte": "Hady vomangan' Ikirijavola, ka avy hatrany dia ny voamasony no potairina" },
+  { "theme": "vomanga", "texte": "Very maina toy ny vomanga atora-kisoa" },
+
+  { "theme": "voninahitra", "texte": "Sarotra omem-boninahitra tahaka ny mandady hajaina" },
+  { "theme": "voninahitra", "texte": "Akoholahy mikokokoko akohovavy, tsy hanin-kahavoky, fa voninshitra hifanomezana" },
+  { "theme": "voninahitra", "texte": "Ny voninahitra omena an-tsovika, aza atao am-patam-bary" },
+
+  { "theme": "vorona", "texte": "Ny vitsika manana ny lavany, ny vorona manana ny akaniny, ary ny olona manana ny" },
+  { "theme": "vorona", "texte": "tranony Na mahay manjohy aza ny kibobo, ny alika koa mahay manimbolo" },
+  { "theme": "vorona", "texte": "Fodilahy ririnina, mitovy volo amin'ny sorohitra" },
+  { "theme": "vorona", "texte": "Aza mandoka tena ohatra ny papelika" },
+  { "theme": "vorona", "texte": "Ny goaika tsy atoro tanim-boanjo" },
+  { "theme": "vorona", "texte": "Akohokely lasam-papango, ka misidina ambony vao tra-pahoriana" },
+  { "theme": "vorona", "texte": "Mipaoka imason'ny tompony toy ny voromahery" },
+  { "theme": "vorona", "texte": "Ny akanga maro tsy vakin'amboa" },
+  { "theme": "vorona", "texte": "Vivy nanitrika, ka bongo mason'ny nahiny" },
+  { "theme": "vorona", "texte": "Voron-dolo miaraka amin'ny akoho, mială fa tsy havanay" },
+  { "theme": "vorona", "texte": "Vano am-balam-parihy ihany aho, ka raha tazanina ton avo dingana, hatonina toa kely fingotra" },
+  { "theme": "vorona", "texte": "Maro ny vorona, fa ny railovy no manga feo" },
+  { "theme": "vorona", "texte": "Lany ny kipikipy zato, vao tonga ny voron-tsara dia" },
+  { "theme": "vorona", "texte": "Vorondolo monina an-tanana haolo, tsy nangalatra fa tsara fonenana" },
+  { "theme": "vorona", "texte": "Vorondolo miseho andro, ka ny tararaka aza manenjika" },
+
+  { "theme": "zanaka", "texte": "Zanaka fito tsy mahafehy trano, fa ny fanahy fito no mahafehy trano" },
+  { "theme": "zanaka", "texte": "Raha zanaka tsy tia ray aman-dreny, miteraha mba habita" },
+  { "theme": "zanaka", "texte": "Tsy misy mamy toy ny zanaka, fa raha manaiki-nono ahifika" },
+  { "theme": "zanaka", "texte": "Ny zanaka tiana no anarina sy faizina" },
+  { "theme": "zanaka", "texte": "Ny zanaka tiana tsy hitsitsiana tsora-kazo" },
+  { "theme": "zanaka", "texte": "Samy zanaka, ka aza atao tombo sy ala" },
+  { "theme": "zanaka", "texte": "Naniry zaza ka tera-dahy" },
+  { "theme": "zanaka", "texte": "Ny zanaka Hendry mahafaly ny rainy, fa ny zanaka adala mampalahelo ny reniny" },
+  { "theme": "zanaka", "texte": "Ny helaky ny ray tsy heloky ny zanaka" },
+
+  { "theme": "zandry", "texte": "Manan-Joky aft-kolan-teny, manan-jandry afa-kolan'entana" },
+  { "theme": "zandry", "texte": "Vadin-joky, kilalaon-jandry" },
+  { "theme": "zandry", "texte": "Zoky be toa ray, zandry mahaleo mahalasana" },
+
+  { "theme": "zaza", "texte": "Malaza ho avy any Namehana, ka tsy mitondra voasary hoan-jaza" },
+  { "theme": "zaza", "texte": "Valala tsy an-tanana tsy stolo-jaza" },
+  { "theme": "zaza", "texte": "Nagiry zaza ka tera-dahy" },
+  { "theme": "zaza", "texte": "Azą mivoaka miditra toa lelon-jaza" },
+  { "theme": "zaza", "texte": "Aza mahajery voamason-jaza" },
+  { "theme": "zaza", "texte": "Lalao amin-jaza, ka atao izay tay hampitomany azy" },
+  { "theme": "zaza", "texte": "Manaram-po fahazaza, ka maka kitay fotsy volo" },
+  { "theme": "zaza", "texte": "Tsy mahavaly fitia toa zaza" },
+  { "theme": "zaza", "texte": "Maniraka zaza tay nateraka, mahabe vatan'orona" },
+  { "theme": "zaza", "texte": "Zaza nilaozan-tsakaiza, ka milalao vovok'irery" },
+  { "theme": "zaza", "texte": "Zaza vonton'anatra, ka eny an-tsena no manao mbay lalana" },
+  { "theme": "zaza", "texte": "Zaro amin'ny lalana tokony alehany ny zaza, na efa antitra aza izy tay hiala amin'izany" },
+
+  { "theme": "zoky", "texte": "Manan-joky afakolan-teny, manan-janary afakolan'entana" },
+  { "theme": "zoky", "texte": "Loharano tsy dikain'ny zinga, ary ny zoky tsy ialohavan-teny" },
+  { "theme": "zoky", "texte": "Vadin-joky kilalaon-jandry" },
+  { "theme": "zoky", "texte": "Ny zoky be toa ray ihany" },
+
+  { "theme": "zozoro", "texte": "Toy ny zozoro an-keniheny, misedra rivotra miara-midola, toherin-drano, miara-milamaka" },
+  { "theme": "zozoro", "texte": "Langilangy zozoro, midoboka fa tsy maharary" },
+  { "theme": "zozoro", "texte": "Zozoro anaty farihy, ka raha tsofin'ny rivotra miara-miraika" }
+]
+
+
